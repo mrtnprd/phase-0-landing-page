@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+}
+#hero {
+    background-color: #e2e2e2;
+    padding: 20px;
+    text-align: center;
+    flex-direction: column;
+    display: flex;
+    justify-content: space-between;
+}
+.nav-links {
+    list-style-type: none;
+    padding: 0;
+    display: flex;     
+}
+li {
+    margin: 5px 0;
+    padding: 10px;
+}   
+a  { 
+    text-decoration: none;
+    color: #333;
+}      
+#home, #about, #contact, #skills, #projects {
+    padding: 20px;
+}
+#home {
+    background-color: #f4f4f4;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+}
+#about {
+    background-color: #d4d4d4;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+}
+.biography {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+#skills {
+    background-color: #c4c4c4;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+}
+.skills-list {
+    list-style-type: square;
+    padding: 0;
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: flex-start;
+
+}
+#projects {
+    background-color: #b4b4b4;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+}  
+#contact {
+    background-color: #a4a4a4;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+}
+#footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
